@@ -1,0 +1,24 @@
+# School management server + web dashboard (install on ONE school computer, or on a single board for a pilot).
+[Unit]
+Description=Tahta Uykuda management server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=tahta-uykuda
+Group=tahta-uykuda
+ExecStart=/usr/bin/tahta-uykuda server
+Restart=on-failure
+RestartSec=5
+StateDirectory=tahta-uykuda
+Environment=TAHTA_DATA_DIR=/var/lib/tahta-uykuda
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/tahta-uykuda
+MemoryMax=400M
+
+[Install]
+WantedBy=multi-user.target

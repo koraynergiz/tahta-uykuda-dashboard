@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card { @apply rounded-3xl border border-slate-200/80 bg-white p-5 shadow-sm shadow-slate-200/40 dark:border-white/10 dark:bg-navy-900/70 dark:shadow-none; }
+  .kpi-grid { @apply grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-5; }
+}
+html, body, #root { min-height: 100%; }
+body { -webkit-tap-highlight-color: transparent; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

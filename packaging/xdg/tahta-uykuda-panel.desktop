@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Tahta Uykuda
+Name[tr]=Tahta Uykuda
+Comment=Teacher Mode panel and session helper
+Comment[tr]=Öğretmen modu paneli ve oturum yardımcısı
+Exec=/usr/bin/tahta-uykuda panel
+Icon=tahta-uykuda
+Terminal=false
+X-GNOME-Autostart-enabled=true
+NoDisplay=false
+Categories=Utility;Education;

@@ -1,0 +1,41 @@
+# Tahta Uykuda configuration  (/etc/tahta-uykuda/config.toml on a smartboard)
+# Only write what you want to change – every other value has a safe default.
+# After editing:  sudo systemctl restart tahta-uykuda-agent
+
+[general]
+language = "tr"               # tr | en
+timezone = "Europe/Istanbul"
+school_open = "07:30"
+school_close = "17:30"
+
+[agent]
+# observe      -> only records data and what it WOULD do (start here: baseline weeks!)
+# display_only -> may turn the display off; never suspends the computer
+# full         -> may suspend with an RTC wake alarm (ONLY after docs/HARDWARE_TEST.md passed)
+mode = "observe"
+board_id = ""                 # from the dashboard: Smartboards -> Add board
+token = ""                    # shown once when the board is added
+server_url = ""               # e.g. "http://192.168.1.10:8080"; empty = standalone board
+
+[policy]
+wake_lead_min = 2             # wake this many minutes before a lesson
+min_idle_break_min = 4
+min_idle_lesson_min = 20
+countdown_s = 30
+
+[energy]
+# Replace with YOUR wattmeter measurements and electricity tariff.
+active_w = 200.0
+display_off_w = 35.0
+suspend_w = 5.0
+price_per_kwh = 4.5
+co2_kg_per_kwh = 0.442
+
+[privacy]
+retention_days = 180
+
+[server]
+host = "0.0.0.0"              # listen on the school network (use a firewall!)
+port = 8080
+demo = false                  # true only on presentation laptops
+cors_origins = []

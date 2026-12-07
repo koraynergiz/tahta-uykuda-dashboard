@@ -1,0 +1,11 @@
+[Unit]
+Description=Tahta Uykuda nightly model training (local board data)
+
+[Service]
+Type=oneshot
+User=tahta-uykuda
+Group=tahta-uykuda
+Environment=TAHTA_DATA_DIR=/var/lib/tahta-uykuda
+ExecStart=/usr/bin/tahta-uykuda train
+Nice=19
+IOSchedulingClass=idle

@@ -1,0 +1,18 @@
+classroom,weekday,start,end,kind,subject
+9-A,Pazartesi,08:30,09:10,lesson,Matematik
+9-A,Pazartesi,09:20,10:00,lesson,Matematik
+9-A,Pazartesi,10:10,10:50,lesson,Fizik
+9-A,Pazartesi,11:00,11:40,lesson,Türk Dili ve Edebiyatı
+9-A,Pazartesi,11:50,12:30,free,Boş ders
+9-A,Pazartesi,12:30,13:15,lunch,Öğle arası
+9-A,Pazartesi,13:15,13:55,lesson,İngilizce
+9-A,Pazartesi,14:05,14:45,lesson,Tarih
+9-A,Pazartesi,14:55,15:35,lesson,Beden Eğitimi
+9-A,Salı,08:30,09:10,lesson,Kimya
+9-A,Salı,09:20,10:00,lesson,Kimya
+9-A,Salı,10:10,10:50,lesson,Biyoloji
+9-A,Salı,11:00,11:40,lesson,Coğrafya
+9-A,Salı,11:50,12:30,lesson,Bilişim
+9-A,Salı,12:30,13:15,lunch,Öğle arası
+9-A,Salı,13:15,13:55,lesson,Matematik
+9-A,Salı,14:05,14:45,lesson,Felsefe

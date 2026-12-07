@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+if [ "$1" = "remove" ]; then
+    systemctl disable --now tahta-uykuda-agent.service tahta-uykuda-server.service tahta-uykuda-train.timer 2>/dev/null || true
+fi
+exit 0

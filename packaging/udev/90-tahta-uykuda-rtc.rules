@@ -1,0 +1,2 @@
+# Let the tahta-uykuda group program the RTC wake alarm (and nothing else).
+ACTION=="add", SUBSYSTEM=="rtc", KERNEL=="rtc0", RUN+="/bin/chgrp tahta-uykuda /sys%p/wakealarm", RUN+="/bin/chmod g+w /sys%p/wakealarm"

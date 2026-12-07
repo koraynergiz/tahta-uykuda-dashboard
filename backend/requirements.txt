@@ -1,0 +1,8 @@
+# Runtime dependencies. On Pardus ETAP 23 (Debian 12) you can instead install:
+#   sudo apt install python3-fastapi python3-uvicorn python3-numpy python3-pandas python3-sklearn python3-fpdf python3-pyqt5
+fastapi>=0.92
+uvicorn>=0.17
+numpy>=1.21
+pandas>=1.3
+scikit-learn>=1.0
+fpdf2>=2.5

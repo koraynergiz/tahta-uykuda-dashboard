@@ -1,0 +1,30 @@
+# Board agent – runs on every smartboard as an unprivileged system user.
+[Unit]
+Description=Tahta Uykuda smartboard energy agent
+After=systemd-logind.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=tahta-uykuda
+Group=tahta-uykuda
+ExecStart=/usr/bin/tahta-uykuda agent
+Restart=always
+RestartSec=5
+# /run/tahta-uykuda/agent.sock is created here (session helpers connect to it)
+RuntimeDirectory=tahta-uykuda
+RuntimeDirectoryMode=0755
+StateDirectory=tahta-uykuda
+Environment=TAHTA_DATA_DIR=/var/lib/tahta-uykuda
+# Hardening: the agent needs no root, no new privileges and only its own data folder.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/tahta-uykuda -/sys/class/rtc/rtc0/wakealarm
+CPUQuota=10%
+MemoryMax=150M
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

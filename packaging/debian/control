@@ -1,0 +1,12 @@
+Package: tahta-uykuda
+Version: @VERSION@
+Section: education
+Priority: optional
+Architecture: all
+Maintainer: Tahta Uykuda Ekibi <tahta-uykuda@example.org>
+Depends: python3 (>= 3.9), python3-numpy, python3-pandas, python3-sklearn, python3-fastapi, python3-uvicorn, python3-fpdf, systemd, policykit-1 | polkitd
+Recommends: python3-pyqt5, x11-xserver-utils, libxss1
+Description: AI-powered smartboard energy management (Tahta uyusun, gelecek uyansın.)
+ Tahta Uykuda predicts when classroom smartboards are not needed and puts
+ them into a display-off or suspend state, waking them before the next
+ lesson. Teachers can always override. Collects only anonymous counts.

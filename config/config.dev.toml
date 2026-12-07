@@ -1,0 +1,6 @@
+# Development / competition laptop: demo mode on, listen only locally.
+[server]
+host = "127.0.0.1"
+port = 8080
+demo = true
+cors_origins = ["http://localhost:5173"]

@@ -1,0 +1,8 @@
+// Allow ONLY the tahta-uykuda service user to suspend (never power off / reboot).
+polkit.addRule(function(action, subject) {
+    if (subject.user == "tahta-uykuda" &&
+        (action.id == "org.freedesktop.login1.suspend" ||
+         action.id == "org.freedesktop.login1.suspend-multiple-sessions")) {
+        return polkit.Result.YES;
+    }
+});

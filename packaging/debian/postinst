@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+if [ "$1" = "configure" ]; then
+    getent group tahta-uykuda >/dev/null || addgroup --system tahta-uykuda
+    getent passwd tahta-uykuda >/dev/null || adduser --system --ingroup tahta-uykuda --home /var/lib/tahta-uykuda --no-create-home --shell /usr/sbin/nologin tahta-uykuda
+    install -d -o tahta-uykuda -g tahta-uykuda -m 0750 /var/lib/tahta-uykuda
+    udevadm control --reload-rules 2>/dev/null || true
+    udevadm trigger --subsystem-match=rtc 2>/dev/null || true
+    systemctl daemon-reload || true
+    # Safe default: the agent starts in "observe" mode (it never sleeps the board until you change config.toml).
+    systemctl enable --now tahta-uykuda-agent.service || true
+    systemctl enable --now tahta-uykuda-train.timer || true
+fi
+exit 0

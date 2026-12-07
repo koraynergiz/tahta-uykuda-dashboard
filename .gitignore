@@ -1,0 +1,14 @@
+backend/.venv/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+dist/
+.demo-data/
+*.db
+*.db-wal
+*.db-shm
+secret.key
+initial-admin-password.txt
+.DS_Store

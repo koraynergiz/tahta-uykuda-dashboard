@@ -1,0 +1,6 @@
+[Tahta Uykuda suspend]
+Identity=unix-user:tahta-uykuda
+Action=org.freedesktop.login1.suspend;org.freedesktop.login1.suspend-multiple-sessions
+ResultAny=yes
+ResultInactive=yes
+ResultActive=yes
